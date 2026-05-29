@@ -1,0 +1,7 @@
+{
+  "name": "Risevlbotgemi",
+  "model": {
+    "api": "github",
+    "model": "copilot"
+  }
+}
